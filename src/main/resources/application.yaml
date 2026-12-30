@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: spring-auth-template
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5432/test_db
+    username: postgres
+    password: password
+  jpa:
+    database: postgresql
+    hibernate:
+      ddl-auto: create-drop
+  flyway:
+    enabled: false
+
+jwt:
+  secret-key: 0709b8fbc4c778aed18385fd53268cc7dcbe215a3eea213c7234af6ed3bfdb41
+
+server:
+  port: 8080
